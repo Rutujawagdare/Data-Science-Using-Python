@@ -1,0 +1,6 @@
+customer_id,transaction_amount,transaction_type,region
+1,250.0,online,North
+2,480.0,offline,East
+3,,online,West
+4,300.0,,South
+5,700.0,offline,North
